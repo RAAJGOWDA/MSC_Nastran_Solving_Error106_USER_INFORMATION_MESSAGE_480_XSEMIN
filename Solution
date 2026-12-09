@@ -1,1 +1,1 @@
-# MSC_Nastran_Solving_Error106
+Sol. In the bulk data file specify SOL, PARAM Cards and then run nastran to start solving the FEM Problem.
