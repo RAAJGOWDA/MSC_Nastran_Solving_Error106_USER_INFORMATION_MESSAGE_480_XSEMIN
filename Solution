@@ -1,1 +1,1 @@
-Sol. In the bulk data file specify SOL, PARAM Cards and then run nastran it get's resolved.
+Sol. To resolve the issue, add the appropriate SOL and PARAM entries to the Executive and Bulk Data sections of your input deck, then re-run Nastran.
